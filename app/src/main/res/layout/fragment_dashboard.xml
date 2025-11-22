@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.dashboard.DashboardFragment"
+    android:background="@color/blue">
+
+
+    <FrameLayout
+        android:id="@+id/linearLayout3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Günlük Hedefler -->
+        <TextView
+            android:id="@+id/textDashboard"
+            android:layout_width="103dp"
+            android:layout_height="0dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Günlük Hedefler"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edit_daily_steps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Adım Hedefi"
+            android:inputType="number" />
+
+        <TextView
+            android:id="@+id/exercise_suggestion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Öneri: Daha fazla yürüyüş yapın!"
+            android:textSize="16sp" />
+
+        <!-- Haftalık Hedefler -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Haftalık Hedefler"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout3"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Günlük Hedefler"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Günlük hedefler için kullanıcı girişi -->
+
+        <TextView
+            android:id="@+id/previous_week_steps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Geçen Haftaki Adımlar: 0" />
+
+        <TextView
+            android:id="@+id/current_week_steps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bu Haftaki Adımlar: 0" />
+
+        <TextView
+            android:id="@+id/steps_comparison"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Karşılaştırma: 0" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/button_set_targets"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hedefleri Belirle"
+        tools:layout_editor_absoluteX="37dp"
+        tools:layout_editor_absoluteY="293dp" />
+
+    <EditText
+        android:id="@+id/edit_daily_calories"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kalori Hedefi"
+        android:inputType="number"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="194dp" />
+
+    <ProgressBar
+        android:id="@+id/weekly_target_progress"
+        style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="0"
+        tools:layout_editor_absoluteX="9dp"
+        tools:layout_editor_absoluteY="313dp" />
+
+    <EditText
+        android:id="@+id/edit_daily_water"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Su Hedefi (L)"
+        android:inputType="numberDecimal"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="407dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

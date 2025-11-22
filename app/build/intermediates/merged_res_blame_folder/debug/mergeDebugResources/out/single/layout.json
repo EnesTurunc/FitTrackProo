@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-mergeDebugResources-58:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-main-61:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-mergeDebugResources-58:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-main-61:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-mergeDebugResources-58:\\layout\\activity_registeractivity.xml",
+        "source": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-main-61:\\layout\\activity_registeractivity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-mergeDebugResources-58:\\layout\\fragment_notifications.xml",
+        "source": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-main-61:\\layout\\fragment_notifications.xml"
+    },
+    {
+        "merged": "com.example.fittrackpro.app-mergeDebugResources-58:/layout/activity_dashboard.xml",
+        "source": "com.example.fittrackpro.app-main-61:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-mergeDebugResources-58:\\layout\\activity_dashboard.xml",
+        "source": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-main-61:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-mergeDebugResources-58:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-main-61:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-mergeDebugResources-58:\\layout\\activity_anamenu.xml",
+        "source": "C:\\Users\\Enes\\.gradle\\daemon\\8.7\\com.example.fittrackpro.app-main-61:\\layout\\activity_anamenu.xml"
+    }
+]
